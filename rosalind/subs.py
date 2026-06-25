@@ -8,3 +8,5 @@ for i in range(len(s)):
         positions.append(i + 1)
 
 print(*positions)
+
+print("JUDITH")
