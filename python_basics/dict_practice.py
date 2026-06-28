@@ -1,5 +1,5 @@
 
-#딕셔너리
+#dictionary
 gc_score = {
     "TP53": 0.95,
     "EGFR": 0.85,
@@ -9,8 +9,8 @@ gc_score = {
 print(gc_score["TP53"])
 
 
-#함수
+#function
 def show_score(gene):
     print(gc_score[gene])
 
-    show_score("EGFR")
+show_score("EGFR")
